@@ -1,0 +1,47 @@
+/*
+  This file documents all design tokens used across the project.
+  Tokens are declared in app/globals.css :root and referenced here
+  for documentation and IDE intellisense purposes.
+
+  ── Colors ────────────────────────────────────
+  --bg           Page background  #F5F7FF
+  --bg-white     White surfaces   #FFFFFF
+  --bg-card      Card surface     #FFFFFF
+  --border       Subtle border    rgba(15,22,65,0.09)
+  --border-md    Medium border    rgba(15,22,65,0.14)
+  --blue         Primary          #2563EB
+  --blue-dark    Hover state      #1a46c0
+  --blue-light   Tint bg          #EEF2FF
+  --violet       Accent           #7C3AED
+  --text         Body text        #0F1629
+  --text-2       Secondary text   #3D4A6B
+  --muted        Placeholder      #7A8BA8
+  --white        Pure white       #FFFFFF
+
+  ── Gradients ─────────────────────────────────
+  --grad         Blue → Violet    linear-gradient(135deg,#2563EB,#7C3AED)
+  --grad-soft    Light blue tint  linear-gradient(135deg,#EEF2FF,#F5F3FF)
+  --grad-text    Text gradient    linear-gradient(95deg,#2563EB,#7C3AED)
+
+  ── Shadows ───────────────────────────────────
+  --shadow-xs    1px lift
+  --shadow-sm    4px lift
+  --shadow-md    8px lift
+  --shadow-lg    20px lift
+  --shadow-blue  Colored blue shadow
+
+  ── Spacing & Shape ───────────────────────────
+  --radius       Card radius      16px
+  --radius-sm    Input radius     10px
+  --radius-pill  Pill/badge       999px
+  --section-py   Section padding  100px (72px mobile)
+  --container-px Side padding     24px
+  --container-max Max width       1200px
+
+  ── Typography ────────────────────────────────
+  --font-head    Plus Jakarta Sans
+  --font-body    Outfit
+
+  ── Animation ─────────────────────────────────
+  --transition   Smooth easing    0.32s cubic-bezier(.4,0,.2,1)
+*/

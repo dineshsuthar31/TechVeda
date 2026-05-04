@@ -1,0 +1,58 @@
+import { Project } from "@/types";
+
+export const projects: Project[] = [
+  {
+    emoji: "💼",
+    bg: "linear-gradient(135deg,#e8eeff,#c7d3ff)",
+    title: "FinEdge — Banking Dashboard",
+    desc: "Real-time financial analytics platform serving 50K+ users across the GCC region.",
+    chip: "FinTech",
+    chipColor: "#2563EB",
+    chipBg: "#EEF2FF",
+  },
+  {
+    emoji: "🏥",
+    bg: "linear-gradient(135deg,#e0f7fa,#b2ebf2)",
+    title: "MedVault — Health Records SaaS",
+    desc: "HIPAA-compliant patient management system with AI-powered diagnostic suggestions.",
+    chip: "HealthTech",
+    chipColor: "#0891b2",
+    chipBg: "#e0f7fa",
+  },
+  {
+    emoji: "🛒",
+    bg: "linear-gradient(135deg,#f5f3ff,#ede9fe)",
+    title: "Velora — E-commerce Engine",
+    desc: "D2C marketplace with AI personalisation handling $2M+ monthly GMV.",
+    chip: "E-Commerce",
+    chipColor: "#7c3aed",
+    chipBg: "#f5f3ff",
+  },
+  {
+    emoji: "🚀",
+    bg: "linear-gradient(135deg,#ecfdf5,#d1fae5)",
+    title: "LaunchPad — Startup CRM",
+    desc: "Investor + founder CRM with AI deal scoring used by 120+ VC firms globally.",
+    chip: "SaaS",
+    chipColor: "#059669",
+    chipBg: "#ecfdf5",
+  },
+  {
+    emoji: "🌍",
+    bg: "linear-gradient(135deg,#fff7ed,#fed7aa)",
+    title: "TravelNest — Trip Planner",
+    desc: "AI itinerary generator with live pricing data for 180+ destinations worldwide.",
+    chip: "TravelTech",
+    chipColor: "#ea580c",
+    chipBg: "#fff7ed",
+  },
+  {
+    emoji: "📊",
+    bg: "linear-gradient(135deg,#fdf4ff,#f5d0fe)",
+    title: "DataPulse — Analytics SaaS",
+    desc: "No-code BI platform replacing costly tools for growth-stage SMEs.",
+    chip: "Analytics",
+    chipColor: "#9333ea",
+    chipBg: "#fdf4ff",
+  },
+];

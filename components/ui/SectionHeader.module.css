@@ -1,0 +1,25 @@
+.wrapper {
+  text-align: center;
+}
+
+.pillWrap {
+  margin-bottom: 14px;
+}
+
+.title {
+  font-family: var(--font-head);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 1.08rem;
+  max-width: 540px;
+  margin: 0 auto 56px;
+  line-height: 1.8;
+}

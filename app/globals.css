@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* ─────────────────────────────
+   DESIGN TOKENS
+───────────────────────────── */
+:root {
+  /* Colors */
+  --bg:           #F5F7FF;
+  --bg-white:     #FFFFFF;
+  --bg-card:      #FFFFFF;
+  --border:       rgba(15, 22, 65, 0.09);
+  --border-md:    rgba(15, 22, 65, 0.14);
+
+  --blue:         #2563EB;
+  --blue-dark:    #1a46c0;
+  --blue-light:   #EEF2FF;
+  --violet:       #7C3AED;
+  --text:         #0F1629;
+  --text-2:       #3D4A6B;
+  --muted:        #7A8BA8;
+  --white:        #FFFFFF;
+
+  /* Gradients */
+  --grad:         linear-gradient(135deg, #2563EB 0%, #7C3AED 100%);
+  --grad-soft:    linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 100%);
+  --grad-text:    linear-gradient(95deg, #2563EB 0%, #7C3AED 100%);
+
+  /* Shadows */
+  --shadow-xs:    0 1px 3px rgba(15,22,65,0.07), 0 1px 2px rgba(15,22,65,0.05);
+  --shadow-sm:    0 4px 12px rgba(15,22,65,0.08), 0 2px 4px rgba(15,22,65,0.05);
+  --shadow-md:    0 8px 28px rgba(15,22,65,0.10), 0 4px 8px rgba(15,22,65,0.06);
+  --shadow-lg:    0 20px 60px rgba(15,22,65,0.12), 0 8px 16px rgba(15,22,65,0.08);
+  --shadow-blue:  0 12px 40px rgba(37,99,235,0.22);
+
+  /* Misc */
+  --radius:       16px;
+  --radius-sm:    10px;
+  --radius-pill:  999px;
+  --transition:   0.32s cubic-bezier(.4,0,.2,1);
+  --font-head:    'Plus Jakarta Sans', sans-serif;
+  --font-body:    'Outfit', sans-serif;
+
+  /* Section spacing */
+  --section-py:   100px;
+  --container-px: 24px;
+  --container-max:1200px;
+}
+
+/* ─────────────────────────────
+   RESET & BASE
+───────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dot-grid background texture */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(rgba(37,99,235,0.06) 1px, transparent 1px);
+  background-size: 30px 30px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.15);
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--blue), var(--violet));
+  border-radius: 3px;
+}
+
+img, video { max-width: 100%; display: block; }
+button { cursor: pointer; font-family: var(--font-body); }
+a { color: inherit; text-decoration: none; }
+
+/* ─────────────────────────────
+   UTILITY CLASSES
+───────────────────────────── */
+
+/* Gradient text */
+.grad-text {
+  background: var(--grad-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Container */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-px);
+}
+
+/* Section wrapper */
+.section {
+  padding: var(--section-py) 0;
+  position: relative;
+  z-index: 1;
+}
+
+.section--white { background: var(--bg-white); }
+.section--bg    { background: var(--bg); }
+
+/* ─────────────────────────────
+   ANIMATIONS
+───────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(26px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(34,197,94,0.5); }
+  50%       { box-shadow: 0 0 0 6px rgba(34,197,94,0); }
+}
+
+@keyframes loadBar {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* ─────────────────────────────
+   RESPONSIVE HELPERS
+───────────────────────────── */
+@media (max-width: 768px) {
+  :root {
+    --section-py: 72px;
+  }
+}

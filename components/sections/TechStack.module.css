@@ -1,0 +1,47 @@
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 20px;
+  border-radius: 12px;
+  background: var(--bg-white);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-xs);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+  transition: var(--transition);
+  cursor: default;
+  white-space: nowrap;
+  user-select: none;
+}
+.chip:hover {
+  border-color: rgba(37, 99, 235, 0.35);
+  background: var(--blue-light);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+  color: var(--blue);
+}
+
+.emoji {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+@media (max-width: 600px) {
+  .chip { padding: 9px 14px; font-size: 0.82rem; }
+}

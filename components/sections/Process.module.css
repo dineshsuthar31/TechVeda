@@ -1,0 +1,112 @@
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  position: relative;
+}
+
+/* Horizontal track behind the circles */
+.steps::before {
+  content: '';
+  position: absolute;
+  top: 27px;
+  left: calc(10% + 27px);
+  right: calc(10% + 27px);
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--border-md) 10%,
+    var(--border-md) 90%,
+    transparent
+  );
+  z-index: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 10px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Number badge */
+.numWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.num {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: var(--grad);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1rem;
+  color: #fff;
+  box-shadow: var(--shadow-blue);
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+/* Connector line (desktop — hidden on mobile, controlled by ::before) */
+.connector {
+  display: none; /* handled by ::before on parent */
+}
+
+.stepTitle {
+  font-family: var(--font-head);
+  font-size: 0.93rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.stepDesc {
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
+/* Mobile — stack vertically */
+@media (max-width: 768px) {
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .steps::before { display: none; }
+
+  .step {
+    flex-direction: row;
+    text-align: left;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 0 0 32px;
+  }
+  .step:last-child { padding-bottom: 0; }
+
+  .numWrap { margin-bottom: 0; flex-shrink: 0; }
+
+  /* Vertical connector on mobile */
+  .connector {
+    display: block;
+    position: absolute;
+    top: 54px;
+    left: 27px;
+    width: 2px;
+    height: 32px;
+    background: var(--border-md);
+    transform: translateX(-50%);
+  }
+}
